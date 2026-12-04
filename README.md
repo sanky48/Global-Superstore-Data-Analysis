@@ -1,75 +1,95 @@
-# 📊 Global-Superstore-Data-Analysis 
+# 📊 Global-Superstore-Data-Analysis
+
 ## 📌 Project Overview
-Analyzed Global Superstore retail dataset using SQL and created an interactive dashboard in Looker Studio to identify sales, profit, and regional performance trends.
+
+Analyzed the Global Superstore retail dataset using SQL and created an interactive dashboard in Looker Studio to explore sales, profit, product, customer-segment, and regional performance.
+
 ---
 
 ## 🔧 Tools Used
+
 - MySQL Workbench
-- Data Format: CSV
-- IDE: MySQL Workbench
+- CSV dataset
 - Looker Studio
-- Documentation: PDF (Query outputs & insights)
-- Version Control: GitHub
+- GitHub
+- PDF documentation containing query outputs and recommendations
+
 ---
 
-## KPI'S
-- Total Sales
+## 📊 Metrics Demonstrated in the SQL Output
+
+- Total Revenue
+- Total Quantity
 - Total Profit
-- Total Orders
-- Profit Margin
+
 ---
 
-## Dashboard Features
-- Sales trend analysis
-- Region-wise profit analysis
-- Category and sub-category comparison
-- Top profitable products
-- Interactive filters
-- Dashboard link- https://datastudio.google.com/reporting/9db4ac64-1dce-42ca-b9cd-1249cb1e0c0e
+## 📈 Dashboard
+
+The project includes a Looker Studio dashboard with sales and performance visualizations.
+
+[Open the Looker Studio Dashboard](https://datastudio.google.com/reporting/9db4ac64-1dce-42ca-b9cd-1249cb1e0c0e)
+
+![Dashboard Preview](dashboard.png)
+
 ---
 
 ## 🧠 Business Questions Answered
-1. Total revenue, quantity sold, and profit generated
-2. Segment-wise distribution of sales
-3. Top 3 most profitable products
-4. Orders placed after January 2016
-5. Most and least profitable products by sub-category
-6. Customer segment contributing the most revenue
-7. Year-over-year growth in sales and profit
-8. Countries and cities driving the highest sales
-9. Average delivery time across regions
-10. Profit distribution by order priority
-11. Data-driven recommendations to improve profitability
+
+1. What are the total revenue, quantity sold, and profit generated?
+2. How are sales distributed across customer segments?
+3. Which are the top three most profitable products?
+4. How many orders were placed after January 2016?
+5. Which products are the most and least profitable within each sub-category?
+6. Which customer segment contributes the most revenue?
+7. How do sales and profit vary year over year?
+8. Which countries and cities generate the highest sales?
+9. What is the average delivery time across regions?
+10. How is profit distributed across order priorities?
+11. What business recommendations can be drawn from the analysis?
+
+The first ten questions are represented by the SQL query outputs in `Output.pdf`. The recommendations are documented separately in the PDF.
 
 ---
 
 ## SQL Concepts Used
-GROUP BY, ORDER BY
-Aggregate functions (SUM, AVG, COUNT)
-Filtering
-Date functions (STR_TO_DATE, YEAR, DATEDIFF)
-Window Functions (RANK() OVER ())
+
+- Aggregate functions: `SUM()`, `AVG()`, `COUNT()`
+- `GROUP BY` and `ORDER BY`
+- Filtering with `WHERE`
+- Date functions: `STR_TO_DATE()`, `YEAR()`, `DATEDIFF()`
+- Window functions: `RANK() OVER()`
+- Subqueries
+
 ---
 
-📈 Key Highlights
-Used window functions to identify top-performing and loss-making products efficiently
-Converted date columns from text to proper date format for accurate time-based analysis
-Focused on business-friendly outputs instead of raw data dumps
+## 📈 Key Highlights
+
+- Used window functions to identify high-performing and low-performing products.
+- Analyzed sales, profit, customer segments, geography, and shipping duration.
+- Presented query outputs and business recommendations in a separate PDF.
+
 ---
 
 ## 📄 Files Included
-- `queries.sql` → All SQL queries used in this project  
-- `output.pdf` → Results, screenshots, and insights
-- `dashboard.png` → Performance dashboard created in Looker Studio
+
+- `Queries.sql` — SQL queries used in the project
+- `Output.pdf` — Query outputs, screenshots, and recommendations
+- `dashboard.png` — Looker Studio dashboard preview
 
 ---
 
 ## ▶️ How to Use This Project
-1. Import the dataset into MySQL.
-2. Run the queries from `queries.sql`.
-3. Compare outputs with the `output.pdf`.
+
+1. Import the same dataset used for the original analysis into MySQL.
+2. Ensure the imported table is named `store_data` and the columns match those referenced in `Queries.sql`.
+3. Run the queries from `Queries.sql`.
+4. Refer to `Output.pdf` for the original query outputs and documented recommendations.
+
+**Note:** The source dataset is not included in this repository. The uploaded workbook was not confirmed as the exact dataset used to generate the original PDF outputs.
 
 ---
 
 ## 👤 Author
+
 Sanket Ainapure
